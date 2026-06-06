@@ -1,0 +1,38 @@
+# OpenSCAD build artifacts
+*.stl
+*.amf
+*.3mf
+*.dxf
+*.svg
+*.png
+*.echo
+*.ast
+*.term
+*.csg
+
+# Render output directories
+renders/
+exports/
+output/
+stl/
+
+# OpenSCAD cache
+.openscad_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
